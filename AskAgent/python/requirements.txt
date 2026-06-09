@@ -5,7 +5,7 @@ chardet>=5.2.0
 jsonschema>=4.19.1
 mcp>=1.27.0
 marshmallow<5.0.0
-packaging>=16.8,<27
+packaging>=26.2,<27
 protobuf>=7.34.1,<8
 matplotlib>=3.8.0
 python-dotenv>=1.0.0
